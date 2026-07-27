@@ -1,0 +1,16 @@
+# منصة رصد منافسات اعتماد - إعدادات الخادم
+RewriteEngine On
+Options -Indexes
+DirectoryIndex index.php index.html
+
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+<FilesMatch "^(config|\.env|\.htaccess|\.htpasswd)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json
+</IfModule>
