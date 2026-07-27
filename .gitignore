@@ -1,0 +1,39 @@
+# ملفات النظام
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ملفات البيئة
+.env
+.env.local
+
+# ملفات التخزين المؤقت
+*.log
+*.tmp
+cache/
+temp/
+node_modules/
+
+# ملفات المستخدم
+.bash_history
+.gitconfig
+.lesshst
+.ssh/
+
+# ملفات التطبيقات
+AppData/
+OneDrive/
+Downloads/
+Music/
+Pictures/
+Videos/
+
+# ملفات قاعدة البيانات
+*.sqlite
+*.db
+*.sql
+
+# ملفات النسخ الاحتياطي
+*.backup
+*.bak
+*.old
